@@ -172,6 +172,7 @@ def run():
 
 while True:
     try:
+        print("Worker alive:", datetime.now())
         run()
         time.sleep(60)
     except Exception as e:
