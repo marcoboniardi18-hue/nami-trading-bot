@@ -1,10 +1,11 @@
 import requests
 import time
 from datetime import datetime
+import os
 
 # --- CONFIG ---
-TELEGRAM_TOKEN = "8071558746:AAGx-Odzm2WJtP0NKrsWhpblC-vcx-mCgMI"
-CHAT_ID = "6029011933"
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+CHAT_ID = os.getenv("CHAT_ID")
 
 symbols = ["BTCUSDT", "ETHUSDT", "SOLUSDT"]
 
